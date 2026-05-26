@@ -1,0 +1,102 @@
+body{
+ margin: 0px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 150px 600px 1fr;
+    grid-template-rows: 90px 300px 1fr 160px;
+    grid-template-areas:
+        "sidebar header menu"
+        "main main main"
+        "main main main"
+        "footer footer footer";
+    height: 105vh;
+}
+
+
+/*headder*/
+.sidebar {
+    grid-area: sidebar;
+    background: #572020;
+    padding-left: 40px;
+    justify-content: flex-end;
+}
+.logotipo {
+    width: 90px;
+    height: 90px;
+}
+.header {
+    grid-area: header;
+    background: #572020;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    padding: 20px 50px 30px;
+}
+.menu {
+    grid-area: menu;
+    background: #572020;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    gap: 50px;
+}
+.nome {
+    font-size: 35px;                 
+    color: white;                  
+}
+
+.inicio {
+    color: white;
+    font-size: 35px;   
+}
+.sobre2 {
+    display: flex;
+    color:white;
+    font-size: 35px;
+}
+.cardapio3 {
+    color:white;
+    font-size: 35px;
+}
+.contato4 {
+    color:white;
+    font-size: 35px;
+    width: max-content;
+}
+.h1{
+    color: rgb(0, 0, 0);
+}
+.main{
+    grid-area: main;
+    font-size: 30px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    text-align: center;
+
+    /* --- Configuração Perfeita do Fundo Japonês --- */
+    background-image: url('../img/postejapones.png');
+    background-repeat: no-repeat;
+    background-position: center; /* Garante que o poste fique centralizado no topo */
+    background-size: auto 800px;    /* Controla a altura exata do poste */
+
+    /* Alinhamento flexbox para centralizar tudo dentro do main */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.texto{
+    padding-top: 300px;
+}
+
+
+.footer {
+    grid-area: footer;
+    background: #572020;
+    color: white;
+    font-size:15px;
+    text-align: center;
+}

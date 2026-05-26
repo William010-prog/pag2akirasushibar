@@ -1,0 +1,90 @@
+body{
+ margin: 0px;
+}
+
+.container {
+    display: grid;
+   grid-template-columns: 150px 600px 1fr;
+    grid-template-rows: 90px 300px 1fr 160px;
+    grid-template-areas:
+        "sidebar header menu"
+        "main main ad1"
+        "main main ad1"
+        "footer footer footer";
+    height: 125vh;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background: #572020;
+    padding-left: 40px;
+    justify-content: flex-end;
+}
+.logotipo {
+    width: 90px;
+    height: 90px;
+}
+.header {
+    grid-area: header;
+    background: #572020;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    padding: 20px 50px 30px;
+}
+.menu {
+    grid-area: menu;
+    background: #572020;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    gap: 50px;
+}
+.nome {
+    font-size: 35px;                 
+    color: white;                  
+}
+
+.inicio {
+    color: white;
+    font-size: 35px;   
+}
+.sobre2 {
+    display: flex;
+    color:white;
+    font-size: 35px;
+}
+.cardapio3 {
+    color:white;
+    font-size: 35px;
+}
+.contato4 {
+    color:white;
+    font-size: 35px;
+    width: max-content;
+}
+
+.main{
+    grid-area: main;
+    background: rgb(75, 95, 206);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.ad1{
+    grid-area: ad1;
+    background: rgb(62, 83, 202);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer {
+    grid-area: footer;
+    background: #572020;
+    color: white;
+    font-size:15px;
+    text-align: center;
+}
